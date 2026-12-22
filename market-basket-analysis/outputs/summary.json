@@ -1,0 +1,12 @@
+{
+  "data_file": "grocery_demo.csv",
+  "transactions": 2400,
+  "distinct_products": 24,
+  "mean_basket_size": 4.154166666666667,
+  "min_support": 0.04,
+  "min_confidence": 0.28,
+  "min_lift": 1.15,
+  "max_itemset_size": 3,
+  "frequent_itemsets": 50,
+  "association_rules": 61
+}

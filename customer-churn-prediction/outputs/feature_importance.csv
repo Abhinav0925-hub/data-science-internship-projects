@@ -1,0 +1,17 @@
+feature,importance
+category__Contract_Month-to-month,1.1637686292446103
+category__Contract_Two year,0.7883619552810311
+number__tenure,0.7023782375454832
+category__PaymentMethod_Electronic check,0.5495265690853921
+category__InternetService_Fiber optic,0.39708018959152935
+category__Contract_One year,0.36950480291022375
+number__MonthlyCharges,0.28974029095409687
+category__TechSupport_No,0.2738970828332562
+category__PaymentMethod_Mailed check,0.26623778556834476
+category__InternetService_No,0.2305665913010978
+category__TechSupport_No internet service,0.2305665913010978
+category__PaymentMethod_Bank transfer (automatic),0.1977943102030533
+category__InternetService_DSL,0.1606117272370815
+category__PaymentMethod_Credit card (automatic),0.07959260226063483
+number__TotalCharges,0.04068134910259132
+category__TechSupport_Yes,0.03742862047881364

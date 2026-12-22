@@ -1,0 +1,4 @@
+customerID,tenure,Contract,InternetService,TechSupport,PaymentMethod,MonthlyCharges,TotalCharges
+EX-001,3,Month-to-month,Fiber optic,No,Electronic check,82.5,247.5
+EX-002,60,Two year,DSL,Yes,Credit card (automatic),45,2700
+EX-003,23,One year,DSL,Yes,Bank transfer (automatic),52,1196

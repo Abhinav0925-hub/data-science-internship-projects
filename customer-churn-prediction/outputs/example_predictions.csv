@@ -1,0 +1,4 @@
+customerID,churn_probability,predicted_churn
+EX-001,0.91661,1
+EX-002,0.03123,0
+EX-003,0.13712,0

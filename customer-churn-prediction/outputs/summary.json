@@ -1,0 +1,17 @@
+{
+  "data_file": "telecom_demo.csv",
+  "rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "overall_churn_rate": 0.3283333333333333,
+  "selected_by_cv_roc_auc": "Logistic Regression",
+  "decision_threshold": 0.5,
+  "majority_class_test_accuracy": 0.6716666666666666,
+  "selected_test_metrics": {
+    "accuracy": 0.7433333333333333,
+    "recall": 0.5126903553299492,
+    "precision": 0.6352201257861635,
+    "f1": 0.5674157303370787,
+    "roc_auc": 0.7666801022785958
+  }
+}
